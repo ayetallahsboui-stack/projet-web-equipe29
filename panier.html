@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ton panier ATHLETIX.">
+<title>Panier | ATHLETIX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Oswald:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="annonce">LIVRAISON OFFERTE À PARTIR DE 150 DT</div>
+<header>
+  <a href="index.html" class="logo">ATHLETI<span>X</span></a>
+  <nav aria-label="Navigation principale">
+    <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html">Produits</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <a class="panier-lien" href="panier.html">PANIER (<span id="nombre">0</span>)</a>
+</header>
+
+<main>
+  <section class="bandeau-page">
+    <h1>Mon panier</h1>
+    <p>Ton panier est enregistré sur cet appareil.</p>
+  </section>
+
+  <section class="conteneur">
+    <div class="panier-boite">
+      <h2>Récapitulatif</h2>
+      <p>Articles : <span id="nombre-panier">0</span></p>
+      <p class="livraison" id="livraison"></p>
+      <ul id="liste-panier"></ul>
+      <h3>Total : <span id="total">0</span> DT</h3>
+      <button class="btn-panier" type="button" id="viderPanier">VIDER LE PANIER</button>
+      <a href="services.html" class="btn btn-contour">CONTINUER MES ACHATS</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="pied-grille">
+    <div>
+      <div class="logo-pied">ATHLETI<span>X</span></div>
+      <p>WEAR THE EFFORT.<br>THE X FACTOR OF YOUR WORKOUT</p>
+    </div>
+    <nav aria-label="Navigation du pied de page">
+      <h2>Navigation</h2>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html">Produits</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="panier.html">Panier</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li>Tunis, Tunisie</li>
+        <li><a href="mailto:sportfit@athletix.tn">sportfit@athletix.tn</a></li>
+        <li><a href="tel:+21654418115">54 418 115</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© 2026 ATHLETIX. Tous droits réservés.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

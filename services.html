@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Le catalogue ATHLETIX : homme, femme et accessoires.">
+<title>Produits | ATHLETIX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Oswald:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="annonce">LIVRAISON OFFERTE À PARTIR DE 150 DT</div>
+<header>
+  <a href="index.html" class="logo">ATHLETI<span>X</span></a>
+  <nav aria-label="Navigation principale">
+    <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html" aria-current="page">Produits</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <a class="panier-lien" href="panier.html">PANIER (<span id="nombre">0</span>)</a>
+</header>
+
+<main>
+  <section class="bandeau-page">
+    <h1>Nos produits</h1>
+    <p>Homme, femme, accessoires : choisis ton équipement.</p>
+  </section>
+
+  <section class="conteneur" id="homme">
+    <h2 class="titre-section">HOMME</h2>
+    <div class="grille-produits">
+      <article class="carte-produit">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="T-shirt Training" loading="lazy">
+        <p class="p-cat">HOMME / TRAINING</p>
+        <h3>T-shirt Training</h3>
+        <p class="desc">T-shirt respirant, coupe athlétique.</p>
+        <strong class="prix">45 DT</strong>
+        <button type="button" class="btn-ajout" data-nom="T-shirt Training" data-prix="45">AJOUTER AU PANIER</button>
+      </article>
+      <article class="carte-produit">
+        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600" alt="Sweat Performance" loading="lazy">
+        <p class="p-cat">HOMME / LIFESTYLE</p>
+        <h3>Sweat Performance</h3>
+        <p class="desc">Sweat à capuche noir et rouge, intérieur molletonné.</p>
+        <strong class="prix">89 DT</strong>
+        <button type="button" class="btn-ajout" data-nom="Sweat Performance" data-prix="89">AJOUTER AU PANIER</button>
+      </article>
+      <article class="carte-produit">
+        <img src="images/homme_sombre.png" alt="Short Training" loading="lazy">
+        <p class="p-cat">HOMME / TRAINING</p>
+        <h3>Short Training</h3>
+        <p class="desc">Short léger avec ceinture élastique.</p>
+        <strong class="prix">39 DT</strong>
+        <button type="button" class="btn-ajout" data-nom="Short Training" data-prix="39">AJOUTER AU PANIER</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="conteneur" id="femme">
+    <h2 class="titre-section">FEMME</h2>
+    <div class="grille-produits">
+      <article class="carte-produit">
+        <img src="https://www.tascperformance.com/cdn/shop/files/FullBody_9096485e-50b1-48d6-96ea-dc5b89105eae.jpg?v=1762466309&amp;width=1200" alt="Legging Active" loading="lazy">
+        <p class="p-cat">FEMME / FITNESS</p>
+        <h3>Legging Active</h3>
+        <p class="desc">Legging taille haute, stretch et opaque.</p>
+        <strong class="prix">69 DT</strong>
+        <button type="button" class="btn-ajout" data-nom="Legging Active" data-prix="69">AJOUTER AU PANIER</button>
+      </article>
+      <article class="carte-produit">
+        <img src="images/femme_sombre.png" alt="Top Flex" loading="lazy">
+        <p class="p-cat">FEMME / FITNESS</p>
+        <h3>Top Flex</h3>
+        <p class="desc">Top ajusté à dos nageur, ultra-doux.</p>
+        <strong class="prix">42 DT</strong>
+        <button type="button" class="btn-ajout" data-nom="Top Flex" data-prix="42">AJOUTER AU PANIER</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="conteneur" id="accessoires">
+    <h2 class="titre-section">ACCESSOIRES</h2>
+    <div class="grille-produits">
+      <article class="carte-produit">
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600" alt="Sac Training" loading="lazy">
+        <p class="p-cat">ACCESSOIRES</p>
+        <h3>Sac Training</h3>
+        <p class="desc">Sac de sport 30 L résistant à l'eau.</p>
+        <strong class="prix">55 DT</strong>
+        <button type="button" class="btn-ajout" data-nom="Sac Training" data-prix="55">AJOUTER AU PANIER</button>
+      </article>
+      <article class="carte-produit">
+        <img src="images/accessoires_sombre.png" alt="Gants Grip Pro" loading="lazy">
+        <p class="p-cat">ACCESSOIRES</p>
+        <h3>Gants Grip Pro</h3>
+        <p class="desc">Gants de musculation antidérapants.</p>
+        <strong class="prix">25 DT</strong>
+        <button type="button" class="btn-ajout" data-nom="Gants Grip Pro" data-prix="25">AJOUTER AU PANIER</button>
+      </article>
+      <article class="carte-produit">
+        <img src="images/accessoires_sombre.png" alt="Casquette Dri-Fit" loading="lazy">
+        <p class="p-cat">ACCESSOIRES</p>
+        <h3>Casquette Dri-Fit</h3>
+        <p class="desc">Casquette légère et respirante.</p>
+        <strong class="prix">29 DT</strong>
+        <button type="button" class="btn-ajout" data-nom="Casquette Dri-Fit" data-prix="29">AJOUTER AU PANIER</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="conteneur" id="livraison-tarifs">
+    <h2 class="titre-section">TARIFS DE LIVRAISON</h2>
+    <div class="tableau-conteneur">
+      <table>
+        <thead>
+          <tr><th>Montant de la commande</th><th>Délai</th><th>Frais</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Moins de 150 DT</td><td>2 à 4 jours</td><td>8 DT</td></tr>
+          <tr><td>150 DT et plus</td><td>2 à 4 jours</td><td>Offerts</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="pied-grille">
+    <div>
+      <div class="logo-pied">ATHLETI<span>X</span></div>
+      <p>WEAR THE EFFORT.<br>THE X FACTOR OF YOUR WORKOUT</p>
+    </div>
+    <nav aria-label="Navigation du pied de page">
+      <h2>Navigation</h2>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html">Produits</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="panier.html">Panier</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li>Tunis, Tunisie</li>
+        <li><a href="mailto:sportfit@athletix.tn">sportfit@athletix.tn</a></li>
+        <li><a href="tel:+21654418115">54 418 115</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© 2026 ATHLETIX. Tous droits réservés.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

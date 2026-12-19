@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contacte l'équipe ATHLETIX.">
+<title>Contact | ATHLETIX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Oswald:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="annonce">LIVRAISON OFFERTE À PARTIR DE 150 DT</div>
+<header>
+  <a href="index.html" class="logo">ATHLETI<span>X</span></a>
+  <nav aria-label="Navigation principale">
+    <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html">Produits</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+  <a class="panier-lien" href="panier.html">PANIER (<span id="nombre">0</span>)</a>
+</header>
+
+<main>
+  <section class="bandeau-page">
+    <h1>Contact</h1>
+    <p>Une question, une remarque ? Écris-nous : nous sommes toujours à ta disposition.</p>
+  </section>
+
+  <div class="conteneur contact-grille">
+    <section id="formulaire-contact">
+      <h2 class="titre-section">ÉCRIS-NOUS</h2>
+      <form id="formContact" class="formulaire" novalidate>
+        <div class="ligne-champs">
+          <div class="champ">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" placeholder="Ton nom" required>
+            <span class="erreur" id="erreurNom"></span>
+          </div>
+          <div class="champ">
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom" placeholder="Ton prénom" required>
+            <span class="erreur" id="erreurPrenom"></span>
+          </div>
+        </div>
+        <div class="ligne-champs">
+          <div class="champ">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="exemple@site.com" required>
+            <span class="erreur" id="erreurEmail"></span>
+          </div>
+          <div class="champ">
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" name="telephone" placeholder="8 chiffres, ex. 54418115" required>
+            <span class="erreur" id="erreurTelephone"></span>
+          </div>
+        </div>
+        <div class="ligne-champs">
+          <div class="champ">
+            <label for="naissance">Date de naissance</label>
+            <input type="date" id="naissance" name="naissance" required>
+            <span class="erreur" id="erreurNaissance"></span>
+          </div>
+          <div class="champ">
+            <label for="seances">Séances par semaine (facultatif)</label>
+            <input type="number" id="seances" name="seances" min="0" max="14" placeholder="Ex. 3">
+            <span class="erreur"></span>
+          </div>
+        </div>
+        <div class="champ">
+          <fieldset id="groupeGenre">
+            <legend>Genre</legend>
+            <div class="options">
+              <label for="genreH"><input type="radio" id="genreH" name="genre" value="Homme"> Homme</label>
+              <label for="genreF"><input type="radio" id="genreF" name="genre" value="Femme"> Femme</label>
+              <label for="genreA"><input type="radio" id="genreA" name="genre" value="Autre"> Autre</label>
+            </div>
+          </fieldset>
+          <span class="erreur" id="erreurGenre"></span>
+        </div>
+        <div class="champ">
+          <fieldset id="groupeInterets">
+            <legend>Centres d'intérêt</legend>
+            <div class="options">
+              <label for="intFitness"><input type="checkbox" id="intFitness" name="interets" value="Fitness"> Fitness</label>
+              <label for="intRunning"><input type="checkbox" id="intRunning" name="interets" value="Running"> Running</label>
+              <label for="intMuscu"><input type="checkbox" id="intMuscu" name="interets" value="Musculation"> Musculation</label>
+              <label for="intYoga"><input type="checkbox" id="intYoga" name="interets" value="Yoga"> Yoga</label>
+            </div>
+          </fieldset>
+          <span class="erreur" id="erreurInterets"></span>
+        </div>
+        <div class="champ">
+          <label for="sujet">Sujet</label>
+          <select id="sujet" name="sujet">
+            <option value="Question produit">Question produit</option>
+            <option value="Commande">Commande</option>
+            <option value="Partenariat">Partenariat</option>
+            <option value="Autre">Autre</option>
+          </select>
+          <span class="erreur"></span>
+        </div>
+        <div class="champ">
+          <label for="message">Message (10 à 300 caractères)</label>
+          <textarea id="message" name="message" placeholder="Ton message..." required></textarea>
+          <span class="erreur" id="erreurMessage"></span>
+        </div>
+        <div class="actions">
+          <button type="submit">ENVOYER</button>
+          <button type="button" id="btnVider">EFFACER</button>
+        </div>
+        <p class="succes" id="messageSucces" role="status"></p>
+      </form>
+    </section>
+
+    <aside class="coordonnees">
+      <h2>Coordonnées</h2>
+      <ul>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <a href="tel:+21654418115">54 418 115</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>
+          <a href="mailto:sportfit@athletix.tn">sportfit@athletix.tn</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          Tunis, Tunisie
+        </li>
+        <li><a href="https://wa.me/21654418115" target="_blank" rel="noopener">Écrire sur WhatsApp ↗</a></li>
+      </ul>
+      <h2>Horaires du service client</h2>
+      <table>
+        <thead>
+          <tr><th>Jour</th><th>Horaires</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Lundi - Vendredi</td><td>9h - 18h</td></tr>
+          <tr><td>Samedi</td><td>9h - 13h</td></tr>
+          <tr><td>Dimanche</td><td>Fermé</td></tr>
+        </tbody>
+      </table>
+      <iframe title="Carte : Tunis, Tunisie" src="https://www.google.com/maps?q=Tunis,Tunisie&amp;output=embed" loading="lazy"></iframe>
+    </aside>
+  </div>
+
+  <section class="conteneur" id="resultats">
+    <h2 class="titre-section">DEMANDES ENREGISTRÉES</h2>
+    <p class="vide" id="aucuneLigne">Aucune demande pour le moment.</p>
+    <div class="tableau-conteneur">
+      <table id="tableResultats">
+        <thead>
+          <tr>
+            <th>Nom</th><th>Prénom</th><th>E-mail</th><th>Téléphone</th><th>Naissance</th>
+            <th>Genre</th><th>Intérêts</th><th>Sujet</th><th>Séances</th><th>Message</th><th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="pied-grille">
+    <div>
+      <div class="logo-pied">ATHLETI<span>X</span></div>
+      <p>WEAR THE EFFORT.<br>THE X FACTOR OF YOUR WORKOUT</p>
+    </div>
+    <nav aria-label="Navigation du pied de page">
+      <h2>Navigation</h2>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html">Produits</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="panier.html">Panier</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li>Tunis, Tunisie</li>
+        <li><a href="mailto:sportfit@athletix.tn">sportfit@athletix.tn</a></li>
+        <li><a href="tel:+21654418115">54 418 115</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© 2026 ATHLETIX. Tous droits réservés.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
