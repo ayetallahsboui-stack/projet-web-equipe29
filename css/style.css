@@ -1,12 +1,6 @@
-/* ==========================================================
-   ATHLETIX : feuille de style unique (css/style.css)
-   Sommaire :
-   1. Variables   2. Base   3. Header / navigation   4. Hero
-   5. Sections et cartes   6. Galerie   7. Formulaire et tableau
-   8. Panier   10. Footer   11. Animations   12. Responsive
-   ========================================================== */
 
-/* ---------- 1. VARIABLES (charte : rouge, noir, or + 2 polices) ---------- */
+
+/* VARIABLES  */
 :root {
   --couleur-principale: #d4141c;
   --couleur-principale-clair: #f01f28;
@@ -23,7 +17,7 @@
   --transition: 0.25s ease;
 }
 
-/* ---------- 2. BASE ---------- */
+/* BASE */
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
@@ -48,9 +42,12 @@ img, video, iframe { max-width: 100%; }
 img { display: block; }
 button, input, select, textarea { font-family: inherit; font-size: 1rem; }
 button { cursor: pointer; }
-:focus-visible { outline: 2px solid var(--couleur-accent); outline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--couleur-accent);
+   outline-offset: 2px; }
 
-.conteneur { width: 92%; max-width: 75rem; margin: 3.75rem auto; }
+.conteneur { width: 92%; 
+  max-width: 75rem; 
+  margin: 3.75rem auto; }
 .titre-section { font-size: 2.1rem; margin: 0 0 0.4rem; }
 .titre-section::after {
   content: "";
@@ -60,7 +57,8 @@ button { cursor: pointer; }
   margin-top: 0.5rem;
   background-color: var(--couleur-principale);
 }
-.sous-titre { color: var(--couleur-douce); margin: 0.6rem 0 1.6rem; }
+.sous-titre { color: var(--couleur-douce); 
+  margin: 0.6rem 0 1.6rem; }
 .vide { color: var(--couleur-douce); }
 
 /* Boutons */
@@ -81,7 +79,7 @@ button { cursor: pointer; }
 .btn-contour { background-color: transparent; border-color: #fff; }
 .btn-contour:hover { background-color: #fff; color: #111; }
 
-/* ---------- 3. HEADER / NAVIGATION (Grid + sticky) ---------- */
+/* HEADER / NAVIGATION*/
 .annonce {
   background-color: var(--couleur-principale);
   color: #fff;
@@ -144,7 +142,7 @@ nav a:hover::after, nav a[aria-current="page"]::after { width: 100%; }
 }
 .panier-lien:hover { background-color: var(--couleur-principale-clair); }
 
-/* ---------- 4. HERO ---------- */
+/*  HERO */
 .hero {
   position: relative;
   display: flex;
@@ -160,7 +158,9 @@ nav a:hover::after, nav a[aria-current="page"]::after { width: 100%; }
   background-size: 100% 100%, auto 100%;
   background-position: left center, right center;
 }
-.hero-contenu { max-width: 34rem; padding: 2rem 3rem; animation: entree 1s ease both; }
+.hero-contenu { max-width: 34rem; 
+  padding: 2rem 3rem; 
+  animation: entree 1s ease both; }
 .kicker { margin: 0 0 0.9rem; color: #ff3b30; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; }
 .hero h1 { margin: 0 0 1.1rem; font-size: clamp(2.8rem, 8vw, 4.75rem); text-shadow: 0 2px 12px rgba(0, 0, 0, 0.8); }
 .hero p { text-shadow: 0 1px 8px rgba(0, 0, 0, 0.9); }
@@ -180,7 +180,7 @@ nav a:hover::after, nav a[aria-current="page"]::after { width: 100%; }
 .bandeau-page h1 { margin: 0 0 0.4rem; font-size: clamp(2rem, 6vw, 3.2rem); }
 .bandeau-page p { margin: 0; color: var(--couleur-douce); }
 
-/* ---------- 5. SECTIONS ET CARTES (Grid) ---------- */
+/*  SECTIONS ET CARTES (Grid) */
 .categories { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
 .categorie {
   display: flex;
@@ -229,7 +229,7 @@ nav a:hover::after, nav a[aria-current="page"]::after { width: 100%; }
 .carte-produit button:hover { background-color: var(--couleur-principale); color: #fff; }
 
 .a-propos-accueil { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
-.a-propos-image { min-height: 24rem; border: 1px solid var(--couleur-bordure); border-radius: 0.75rem; background: url('../images/fin.jpg') center / cover no-repeat; }
+.a-propos-image { min-height: 24rem; border: 1px solid var(--couleur-bordure); border-radius: 0.75rem; background: url('../images/bicep-push-ups.webp') center / cover no-repeat; }
 .a-propos-texte h2 { font-size: 2.4rem; margin: 0 0 0.9rem; }
 .a-propos-texte p { color: var(--couleur-douce); max-width: 48ch; }
 .lien-rouge { display: inline-block; margin-top: 0.9rem; font-weight: 700; color: var(--couleur-principale-clair); }
@@ -257,7 +257,7 @@ blockquote {
 .encart { margin-top: 1.5rem; padding: 1.2rem 1.4rem; background-color: var(--couleur-carte); border: 1px dashed var(--couleur-accent); border-radius: 0.75rem; }
 .encart h2 { margin-top: 0; font-size: 1.3rem; color: var(--couleur-accent); }
 
-/* ---------- 6. GALERIE ---------- */
+/* GALERIE  */
 .galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1rem; margin: 0; }
 .galerie figure { margin: 0; overflow: hidden; border: 1px solid var(--couleur-bordure); border-radius: 0.75rem; background-color: var(--couleur-carte); }
 .galerie img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform 0.4s ease; }
@@ -266,7 +266,7 @@ blockquote {
 .video-bloc { max-width: 52rem; }
 .video-bloc video { width: 100%; border-radius: 0.75rem; border: 1px solid var(--couleur-bordure); background-color: #000; }
 
-/* ---------- 7. FORMULAIRE ET TABLEAUX ---------- */
+/* FORMULAIRE ET TABLEAUX  */
 .contact-grille { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; align-items: start; }
 .formulaire { display: grid; gap: 1.1rem; padding: 1.5rem; background-color: var(--couleur-carte); border: 1px solid var(--couleur-bordure); border-radius: 0.75rem; }
 .ligne-champs { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
@@ -287,7 +287,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--c
 .invalide { border: 2px solid var(--couleur-principale-clair) !important; }
 .valide { border: 2px solid var(--couleur-valide) !important; }
 fieldset { margin: 0; padding: 0.7rem 0.9rem; border: 1px solid #333; border-radius: 0.5rem; }
-fieldset.invalide, fieldset.valide { border-radius: 0.5rem; }
+fieldset.invalide, fieldset.valide { border-radius: 0.5rem; }  /*je peut l'effacer*/
 .options { display: flex; flex-wrap: wrap; gap: 1rem; }
 .options label { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 400; }
 .erreur { min-height: 1.1rem; font-size: 0.8rem; color: #ff6b6b; }
@@ -321,7 +321,7 @@ tbody tr:hover { background-color: #1d1d1d; }
 td button { padding: 0.35rem 0.7rem; background-color: transparent; color: #fff; border: 1px solid var(--couleur-principale-clair); border-radius: 0.4rem; transition: background-color var(--transition); }
 td button:hover { background-color: var(--couleur-principale); }
 
-/* ---------- 8. PANIER ---------- */
+/* PANIER  */
 .panier-boite { max-width: 40rem; padding: 1.5rem; background-color: var(--couleur-carte); border: 1px solid var(--couleur-bordure); border-radius: 0.75rem; }
 .livraison { font-size: 0.9rem; color: var(--couleur-accent); }
 #liste-panier { margin: 1rem 0; padding: 0; list-style: none; }
@@ -331,7 +331,7 @@ td button:hover { background-color: var(--couleur-principale); }
 .qte-boutons button:hover { background-color: var(--couleur-principale); }
 .panier-boite h2 { margin-top: 0; }
 
-/* ---------- 10. FOOTER (Grid) ---------- */
+/* FOOTER (Grid)  */
 footer { margin-top: 3.75rem; padding: 2.5rem 4% 1.5rem; border-top: 1px solid var(--couleur-bordure); color: var(--couleur-douce); }
 .pied-grille { display: grid; grid-template-columns: 2fr 1fr 1.5fr; gap: 2rem; }
 .logo-pied { font-family: var(--police-titre); font-size: 1.8rem; font-weight: 700; color: #fff; letter-spacing: 0.05em; }
@@ -341,13 +341,13 @@ footer li { margin-bottom: 0.4rem; }
 footer a:hover { color: var(--couleur-principale-clair); text-decoration: underline; }
 .copyright { margin: 1.5rem 0 0; text-align: center; font-size: 0.85rem; }
 
-/* ---------- 11. ANIMATIONS (bonus) ---------- */
+/*  ANIMATIONS (bonus)  */
 @keyframes entree {
   from { opacity: 0; transform: translateY(1.8rem); }
   to { opacity: 1; transform: none; }
 }
 
-/* ---------- 12. RESPONSIVE ---------- */
+/* RESPONSIVE  */
 /* Tablette */
 @media (max-width: 768px) {
   header { grid-template-columns: 1fr auto; }
