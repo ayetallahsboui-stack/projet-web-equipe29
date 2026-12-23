@@ -1,6 +1,6 @@
 
 
-/* VARIABLES  */
+/VARIABLES/
 :root {
   --couleur-principale: #d4141c;
   --couleur-principale-clair: #f01f28;
@@ -17,7 +17,7 @@
   --transition: 0.25s ease;
 }
 
-/* BASE */
+/BASE/
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
@@ -61,7 +61,7 @@ button { cursor: pointer; }
   margin: 0.6rem 0 1.6rem; }
 .vide { color: var(--couleur-douce); }
 
-/* Boutons */
+/Boutons/
 .btn {
   display: inline-block;
   margin: 1.1rem 0.6rem 0 0;
@@ -79,7 +79,7 @@ button { cursor: pointer; }
 .btn-contour { background-color: transparent; border-color: #fff; }
 .btn-contour:hover { background-color: #fff; color: #111; }
 
-/* HEADER / NAVIGATION*/
+/*HEADER*/ /*NAVIGATION*/
 .annonce {
   background-color: var(--couleur-principale);
   color: #fff;
